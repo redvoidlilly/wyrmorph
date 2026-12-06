@@ -15,8 +15,8 @@
     <div><img src="fassets\howdy.gif" height="50" style="transform: translate(20px, -50px);"><img src="id/00000.png"></div>
     
     <nav>
-        <button class="tabName" onclick="showTab(event, 'preview')">Trait Previewer</button>
-        <button class="tabName" onclick="showTab(event, 'dressup')">Dressup</button>
+        <!-- <button class="tabName" onclick="showTab(event, 'preview')">Trait Previewer</button> -->
+        <!-- <button class="tabName" onclick="showTab(event, 'dressup')">Dressup</button> -->
         <button class="tabName" onclick="showTab(event, 'morpher')">Morpher</button>
         <button class="tabName" onclick="showTab(event, 'dropper')">Dropper</button>
         <button class="tabName" onclick="showTab(event, 'dungeon')">Dungeoneering</button>
@@ -27,11 +27,10 @@
   </header>
 
 
-<section id="preview" class="tabContent active"> <!--TRAITS PREVIEWER / "SCRYING" here-->
+<section id="preview" class="tabContent"> <!--TRAITS PREVIEWER / "SCRYING" here-->
     <h2>Trait Previewer</h2>
-    <div id="previewRenderer"></div>
-    <div id="previewControls"></div>
-
+    <div id="previewRenderer"></div> 
+    
 </section>
 
 
@@ -46,6 +45,7 @@
     <h2>Morphing Pot</h2>
     <button type="button" id="rollRandomButton">Roll Random Creature</button>
     <div id="morphRenderer"></div>
+    <div id="morphControls"></div>
     <div><textarea id="morphPostBBCode" readonly></textarea><br><button id="copyPost" onclick="copyText('morphPostBBCode')">Copy BBCode</button></div>
 </section>
 
@@ -53,10 +53,13 @@
 <section id="dropper" class="tabContent"> <!--mimic looting here-->
     <h2>Loot Dropper</h2>
     <div>Username: <input id="UsernameInput"> UserID: <input id="UserIDInput"></div>
-    <div><input type="radio" name="chestType" value="iron"> Iron</div>
-    <div><input type="radio" name="chestType" value="gold"> Gold</div>
-    <div><input type="radio" name="chestType" value="prismatic"> Prismatic</div>
-    <div><input type="radio" name="chestType" value="spooky"> Spooky</div>
+    <div id="chestTypes">
+      <div><input type="radio" name="chestType" value="iron"> Iron</div>
+      <div><input type="radio" name="chestType" value="gold"> Gold</div>
+      <div><input type="radio" name="chestType" value="prismatic"> Prismatic</div>
+      <div><input type="radio" name="chestType" value="spooky"> Spooky</div>
+      <div><input type="radio" name="chestType" value="holly"> Holly</div>
+    </div>
     <!--new chest types here-->
    <div>
     <button id="CSdropRoller" style="background:#69df48;color:#fff;font-weight:bold">
@@ -81,7 +84,3 @@
     <h2>Dungeoneering</h2>
     <div>Dungeoneering interface goes here</div>
 </section>
-
-
-
-</body>

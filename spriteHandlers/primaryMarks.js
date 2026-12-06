@@ -9,7 +9,12 @@ export const primaryMarks = [
     tags: ["common"],
     brightness: "dark",
     files: [
-      "species/wyrm/genes/mark/primary/primary_core_earhorns_dark.webp",
+      "species/wyrm/genes/mark/primary/primary_earhorns_dark_pointy_core.webp",
+      "species/wyrm/genes/mark/primary/primary_earhorns_dark_drooped_core.webp",
+      "species/wyrm/genes/mark/primary/primary_earhorns_dark_drake_core.webp",
+      "species/wyrm/genes/mark/primary/primary_earhorns_dark_fluffy_core.webp",
+      "species/wyrm/genes/mark/primary/primary_earhorns_dark_innocent_core.webp",
+      "species/wyrm/genes/mark/primary/primary_earhorns_dark_jester_core.webp",
       "species/wyrm/genes/mark/primary/primary_core_nose_dark.webp",
       "species/wyrm/genes/mark/primary/primary_shell_dark_clovers_core.webp",
       "species/wyrm/genes/mark/primary/primary_shell_dark_isopod_core.webp",

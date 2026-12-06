@@ -450,7 +450,10 @@ export const basicTraits = {
   tail: "soft",
   tertiary: "none",
   primaryMark: "none",
-  secondaryMark: "none"
+  secondaryMark: "none",
+  primaryColor: "grey",
+  secondaryColor: "grey",
+  eyeColor: "grey"
 };
 export const defaultRoll = rollSelectedTraits(basicTraits);
 
@@ -573,6 +576,9 @@ export function rollSelectedTraits(names) {
     tail: rollTail(names.tail),
     tertiary: rollTertiary(names.tertiary),
     primaryMark: rollPrimaryMark(names.primaryMark),
-    secondaryMark: rollSecondaryMark(names.secondaryMark)
+    secondaryMark: rollSecondaryMark(names.secondaryMark),
+    primaryColor: getTrait(colors, names.primaryColor),
+    secondaryColor: getTrait(colors, names.secondaryColor),
+    eyeColor: getTrait(colors, names.eyeColor)
   };
 }

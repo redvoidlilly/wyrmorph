@@ -32,6 +32,13 @@ button:hover {
     object-fit: contain;
   }
 
+#chestTypes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 #previewRenderer { /* creature renderer for preview page */
   position: relative;
   width: 150px;
@@ -54,16 +61,34 @@ button:hover {
   background: transparent;
   }
 
-#previewControls { /*dropdown elements for preview page */
+#morphControls { /*dropdown elements for preview page */
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px 12px;
   margin: 12px auto;
 }
-#previewControls label {
+#morphControls label {
   display: flex;
   flex-direction: column;
   gap: 3px;
+}
+#morphControls .singleTrait {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.tint-mask {
+  background-color: var(--tint-color);
+  -webkit-mask-image: var(--mask-image);
+  mask-image: var(--mask-image);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
 }
 }

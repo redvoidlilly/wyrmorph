@@ -115,8 +115,6 @@ const traitDropdownLabels = {
   eyeColor: "oculaswirl"
 };
 
-
-
 function writeMorphControls() {
   const controls = document.getElementById("morphControls");
   const traitNames = Object.keys(traitLists);
@@ -145,8 +143,28 @@ function writeMorphControls() {
       renderCreature(selectedTraits, document.getElementById("morphRenderer"));
     }); 
 
+    const control = document.createElement("div");
+    control.className = "singleTrait";
+
+    const rollButton = document.createElement("button");
+    rollButton.type = "button";
+    rollButton.textContent = "R";
+
+    rollButton.addEventListener("click", () => {
+      
+      const alternatives = traitList.filter(trait => trait.name !== select.value);
+      if (alternatives.length === 0) return; // unique check reroller
+
+      const rolledTrait =
+        alternatives[Math.floor(Math.random() * alternatives.length)];
+
+      select.value = rolledTrait.name;
+      select.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+
     label.appendChild(select);
-    controls.appendChild(label);
+    control.append(rollButton, label);
+    controls.appendChild(control);
   }
 }
 

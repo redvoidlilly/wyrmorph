@@ -17,46 +17,58 @@ import { rollInfused, rollSelectedTraits, rollMarks, basicTraits, defaultRoll } 
 export function renderCreature(Roll, renderer) { //render the creature on specified renderer
   const sprites = [];
 
-  const addTraitFiles = (trait) => {
+  const addTraitFiles = (trait, colorChannel) => {
     if (!trait || !trait.files) return;
 
-    for (let i = 0; i < trait.files.length; i++) {
-      const src = trait.files[i];
-
+    for (const src of trait.files) {
       sprites.push({ //pushes src and z to the sprites array
-        src: src,
-        zIndex: spriteLayer(src)
+        src,
+        zIndex: spriteLayer(src),
+        colorChannel
       });
     }
   };
 
-  addTraitFiles(Roll.shell); // Main trait groups
-  addTraitFiles(Roll.leg);
-  addTraitFiles(Roll.neck);
-  addTraitFiles(Roll.cheek);
-  addTraitFiles(Roll.nose);
-  addTraitFiles(Roll.eye);
-  addTraitFiles(Roll.earhorn);
-  addTraitFiles(Roll.eyebrow);
-  addTraitFiles(Roll.tail);
-  addTraitFiles(Roll.tertiary);
-  addTraitFiles({ files: rollMarks(Roll.primaryMark, Roll) });
-  addTraitFiles({ files: rollMarks(Roll.secondaryMark, Roll) });
+  addTraitFiles(Roll.shell, "primaryColor"); // Main trait groups
+  addTraitFiles(Roll.leg, "secondaryColor");
+  addTraitFiles(Roll.neck, "secondaryColor");
+  addTraitFiles(Roll.cheek, "secondaryColor");
+  addTraitFiles(Roll.nose, "primaryColor");
+  addTraitFiles(Roll.eye, "eyeColor");
+  addTraitFiles(Roll.earhorn, "primaryColor");
+  addTraitFiles(Roll.eyebrow, "secondaryColor");
+  addTraitFiles(Roll.tail, "secondaryColor");
+  addTraitFiles(Roll.tertiary, "primaryColor");
+  addTraitFiles({ files: rollMarks(Roll.primaryMark, Roll) }, "primaryColor");
+  addTraitFiles({ files: rollMarks(Roll.secondaryMark, Roll) }, "secondaryColor");
 
   if (Roll.leg.hindleg) { // hindlegs for certain traits
-    addTraitFiles({ files: hindLegFiles });
+    addTraitFiles({ files: hindLegFiles }, "secondaryColor");
   }
 
   sprites.sort((a, b) => a.zIndex - b.zIndex); 
   renderer.replaceChildren();
 
-  for (let i = 0; i < sprites.length; i++) { //img element generation for each sprite
-    const image = document.createElement("img");
-    image.className = "layer";
-    image.src = sprites[i].src;
-    image.alt = "";
-    image.style.zIndex = sprites[i].zIndex;
-    renderer.appendChild(image);
+  for (let i = 0; i < sprites.length; i++) {
+    const sprite = sprites[i];
+    const selectedColor = Roll[sprite.colorChannel];
+
+    if (selectedColor && sprite.src.includes("_color_")) { 
+      const tint = document.createElement("div");
+      tint.className = "layer tint-mask";
+      tint.dataset.colorChannel = sprite.colorChannel;
+      tint.style.zIndex = sprite.zIndex;
+      tint.style.setProperty("--tint-color", selectedColor.hex);
+      tint.style.setProperty("--mask-image", `url("${sprite.src}")`);
+      renderer.appendChild(tint);
+    } else { //in case of missing color channel 
+      const image = document.createElement("img");
+      image.className = "layer";
+      image.src = sprite.src;
+      image.alt = "";
+      image.style.zIndex = sprite.zIndex;
+      renderer.appendChild(image);
+    }
   }
 }
 window.renderCreature = renderCreature;
