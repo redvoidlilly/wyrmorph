@@ -1,0 +1,5 @@
+PrimaryColor= cyan SecondaryColor= ivory EyeColor= grey PrimaryMarks= core SecondaryMarks= socks Eyes= wide Shell= spectre Legs= six Earhorns= fluffy Eyebrows= circle Nose= bulbs Neck= plated Cheek= tuft Tail= stinger Tertiary= dragon
+
+PrimaryColor= darkgrey SecondaryColor= pewter EyeColor= navy PrimaryMarks= alternating SecondaryMarks= socks Eyes= darkwide Shell= clouds Legs= swimmereets Earhorns= pointy Eyebrows= mothy Nose= chomps Neck= plated Cheek= squishy Tail= devil Tertiary= bow
+
+PrimaryColor= plum SecondaryColor= charcoal EyeColor= skyblue PrimaryMarks= stitch SecondaryMarks= mittens Eyes= grump Shell= mossy Legs= floater Earhorns= drake Eyebrows= buge Nose= chomps Neck= tufty Cheek= squishy Tail= stinger Tertiary= dragon
