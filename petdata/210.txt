@@ -1,0 +1,1 @@
+PrimaryColor= chestnut SecondaryColor= tan EyeColor= gold PrimaryMarks= tips SecondaryMarks= cuffs Eyes= brightwide Shell= mossy Legs= flipper Earhorns= deer Eyebrows= circle Nose= basic Neck= floofy Cheek= tuft Tail= soft Tertiary= bow

@@ -1,0 +1,1 @@
+PrimaryColor= pewter SecondaryColor= haze EyeColor= skyblue PrimaryMarks= powder SecondaryMarks= mittens Eyes= wide Shell= clouds Legs= flipper Earhorns= drake Eyebrows= wing Nose= bulbs Neck= tufty Cheek= tuft Tail= whirl Tertiary= winglits

@@ -1,0 +1,1 @@
+PrimaryColor= cordovan SecondaryColor= white EyeColor= sage PrimaryMarks= tips SecondaryMarks= cuffs Eyes= wide Shell= pinecone Legs= wyvern Earhorns= pointy Eyebrows= mothy Nose= basic Neck= floofy Cheek= tuft Tail= superfluff Tertiary= none

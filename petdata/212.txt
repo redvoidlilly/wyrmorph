@@ -1,0 +1,1 @@
+PrimaryColor= ivory SecondaryColor= khaki EyeColor= white PrimaryMarks= lowstripe SecondaryMarks= mittens Eyes= wide Shell= spectre Legs= floater Earhorns= pointy Eyebrows= v Nose= basic Neck= leostar Cheek= pins Tail= fuzzed Tertiary= crownhalo

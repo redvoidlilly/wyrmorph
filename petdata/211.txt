@@ -1,0 +1,1 @@
+PrimaryColor= charcoal SecondaryColor= black EyeColor= ivory PrimaryMarks= drip SecondaryMarks= underbelly Eyes= grump Shell= clovers Legs= wyvern Earhorns= foxleaf Eyebrows= circle Nose= horn Neck= smooth Cheek= tuft Tail= devil Tertiary= none

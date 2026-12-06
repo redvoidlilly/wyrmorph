@@ -1,0 +1,1 @@
+PrimaryColor= licorice SecondaryColor= grey EyeColor= yellow PrimaryMarks= highstripe SecondaryMarks= socks Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= circle Nose= basic Neck= smooth Cheek= tuft Tail= soft Tertiary= scarf

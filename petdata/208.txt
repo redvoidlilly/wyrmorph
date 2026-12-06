@@ -1,0 +1,1 @@
+PrimaryColor= maroon SecondaryColor= blush EyeColor= red PrimaryMarks= alternating SecondaryMarks= mittens Eyes= grump Shell= isopod Legs= six Earhorns= pointy Eyebrows= v Nose= chomps Neck= plated Cheek= pins Tail= devil Tertiary= none

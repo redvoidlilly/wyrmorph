@@ -1,0 +1,1 @@
+PrimaryColor= brown SecondaryColor= beige EyeColor= mulberry PrimaryMarks= flowers SecondaryMarks= underbelly Eyes= wide Shell= stars Legs= swimmereets Earhorns= deer Eyebrows= circle Nose= whiskers Neck= floofy Cheek= tuft Tail= tassel Tertiary= cherub

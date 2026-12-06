@@ -1,0 +1,1 @@
+PrimaryColor= fern SecondaryColor= white EyeColor= maroon PrimaryMarks= core SecondaryMarks= cuffs Eyes= brightwide Shell= pinecone Legs= swimmereets Earhorns= drooped Eyebrows= v Nose= horn Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= bow

@@ -1,0 +1,1 @@
+PrimaryColor= brown SecondaryColor= tan EyeColor= licorice PrimaryMarks= ripple SecondaryMarks= points Eyes= wide Shell= pinecone Legs= six Earhorns= pointy Eyebrows= mothy Nose= whiskers Neck= plated Cheek= squishy Tail= superfluff Tertiary= scarf
