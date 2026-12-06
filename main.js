@@ -12,10 +12,10 @@ import { primaryMarks } from "./spriteHandlers/primaryMarks.js";
 import { secondaryMarks } from "./spriteHandlers/secondaryMarks.js";
 import { tertiary } from "./spriteHandlers/tertiary.js";
 import { spriteLayer } from "./spriteHandlers/layer.js";
-import { rollLootbox, buildCSDropPost, buildFRDropPost, displayDropPreview, rollInfused, rollSelectedTraits, rollMarks } from "./roll.js";
+import { rollLootbox, buildCSDropPost, buildFRDropPost, displayDropPreview, rollInfused, rollSelectedTraits, rollMarks, basicTraits, defaultRoll } from "./roll.js";
+import { renderCreature, renderRandomCreature } from "./spriteHandlers/renderer.js";
 
-// tab button functionality 
-function showTab(event, tabName) {
+function showTab(event, tabName) { // tab button functionality 
   var i, tabContent, tabName;
 
   // hide all
@@ -36,8 +36,8 @@ function showTab(event, tabName) {
 }
 window.showTab = showTab;
 
-// copy bbcode to clipboard buttons function
-function copyText(elementId) {
+
+function copyText(elementId) { // copy bbcode to clipboard buttons function
   var postText = document.getElementById(elementId);
   // Select the text field
   postText.select();
@@ -79,23 +79,7 @@ document.getElementById("FRdropRoller").addEventListener("click", function() { /
         buildFRDropPost(results);
 });
 
-const basicTraits = {
-  shell: "stars",
-  leg: "six",
-  neck: "tufty",
-  cheek: "tuft",
-  nose: "basic",
-  eye: "wide",
-  earhorn: "pointy",
-  eyebrow: "circle",
-  tail: "soft",
-  tertiary: "none",
-  primaryMark: "none",
-  secondaryMark: "none"
-};
-const defaultRoll = rollSelectedTraits(basicTraits);
-
-const previewTraitLists = {
+const traitLists = {
   shell,
   leg,
   neck,
@@ -107,37 +91,45 @@ const previewTraitLists = {
   tail,
   tertiary,
   primaryMark: primaryMarks,
-  secondaryMark: secondaryMarks
+  secondaryMark: secondaryMarks,
+  primaryColor: primaryColor,
+  secondaryColor: secondaryColor,
+  eyeColor: eyeColor
 };
 
-const previewTraitLabels = {
-  shell: "Shell",
-  leg: "Legs",
-  neck: "Neck",
-  cheek: "Cheek",
-  nose: "Nose",
-  eye: "Eyes",
-  earhorn: "Earhorns",
-  eyebrow: "Eyebrows",
-  tail: "Tail",
-  tertiary: "Tertiary",
-  primaryMark: "Primary Mark",
-  secondaryMark: "Secondary Mark"
+const traitDropdownLabels = {
+  shell: "shellcluster",
+  leg: "pawscale",
+  neck: "collamoon",
+  cheek: "chespike",
+  nose: "snootooth",
+  eye: "oculaorb",
+  earhorn: "crowncrystal",
+  eyebrow: "antepetal",
+  tail: "tailfig",
+  tertiary: "tristar",
+  primaryMark: "primaloop",
+  secondaryMark: "auxloop",
+  primaryColor: "primaswirl",
+  secondaryColor: "auxswirl",
+  eyeColor: "oculaswirl"
 };
 
-function createPreviewControls() {
-  const controls = document.getElementById("previewControls");
-  const traitNames = Object.keys(previewTraitLists);
+
+
+function writeMorphControls() {
+  const controls = document.getElementById("morphControls");
+  const traitNames = Object.keys(traitLists);
 
   for (let i = 0; i < traitNames.length; i++) {
     const traitName = traitNames[i];
-    const traitList = previewTraitLists[traitName];
+    const traitList = traitLists[traitName];
     const label = document.createElement("label");
     const select = document.createElement("select");
 
-    label.htmlFor = `preview-${traitName}`;
-    label.textContent = previewTraitLabels[traitName];
-    select.id = `preview-${traitName}`; 
+    label.htmlFor = `morph-${traitName}`;
+    label.textContent = traitDropdownLabels[traitName];
+    select.id = `morph-${traitName}`; 
 
     for (let j = 0; j < traitList.length; j++) {
       const option = document.createElement("option");
@@ -150,7 +142,7 @@ function createPreviewControls() {
     select.addEventListener("change", function() { // updates preview when dropdown option selected
       basicTraits[traitName] = select.value;
       const selectedTraits = rollSelectedTraits(basicTraits);
-      renderCreature(selectedTraits, document.getElementById("previewRenderer"));
+      renderCreature(selectedTraits, document.getElementById("morphRenderer"));
     }); 
 
     label.appendChild(select);
@@ -158,59 +150,8 @@ function createPreviewControls() {
   }
 }
 
-function renderCreature(Roll, renderer) { //render the creature on specified renderer
-  const sprites = [];
-
-  const addTraitFiles = (trait) => {
-    if (!trait || !trait.files) return;
-
-    for (let i = 0; i < trait.files.length; i++) {
-      const src = trait.files[i];
-
-      sprites.push({ //pushes src and z to the sprites array
-        src: src,
-        zIndex: spriteLayer(src)
-      });
-    }
-  };
-
-  addTraitFiles(Roll.shell); // Main trait groups
-  addTraitFiles(Roll.leg);
-  addTraitFiles(Roll.neck);
-  addTraitFiles(Roll.cheek);
-  addTraitFiles(Roll.nose);
-  addTraitFiles(Roll.eye);
-  addTraitFiles(Roll.earhorn);
-  addTraitFiles(Roll.eyebrow);
-  addTraitFiles(Roll.tail);
-  addTraitFiles(Roll.tertiary);
-  addTraitFiles({ files: rollMarks(Roll.primaryMark, Roll) });
-  addTraitFiles({ files: rollMarks(Roll.secondaryMark, Roll) });
-
-  if (Roll.leg.hindleg) { // hindlegs for certain traits
-    addTraitFiles({ files: hindLegFiles });
-  }
-
-  sprites.sort((a, b) => a.zIndex - b.zIndex); 
-  renderer.replaceChildren();
-
-  for (let i = 0; i < sprites.length; i++) { //img element generation for each sprite
-    const image = document.createElement("img");
-    image.className = "layer";
-    image.src = sprites[i].src;
-    image.alt = "";
-    image.style.zIndex = sprites[i].zIndex;
-    renderer.appendChild(image);
-  }
-}
-window.renderCreature = renderCreature;
-
-function renderRandomCreature() { //for random button 
-  renderCreature(rollInfused(), document.getElementById("morphRenderer"));
-}
-
-renderCreature(defaultRoll, document.getElementById("previewRenderer"));
+// renderCreature(defaultRoll, document.getElementById("previewRenderer"));
 renderCreature(defaultRoll, document.getElementById("dressupRenderer"));
 renderCreature(defaultRoll, document.getElementById("morphRenderer"));
-createPreviewControls();
+writeMorphControls();
 document.getElementById("rollRandomButton")?.addEventListener("click", renderRandomCreature);

@@ -438,6 +438,22 @@ export function rollInfused() { //fully randomized roll
   };
 }
 
+export const basicTraits = {
+  shell: "stars",
+  leg: "six",
+  neck: "tufty",
+  cheek: "tuft",
+  nose: "basic",
+  eye: "wide",
+  earhorn: "pointy",
+  eyebrow: "circle",
+  tail: "soft",
+  tertiary: "none",
+  primaryMark: "none",
+  secondaryMark: "none"
+};
+export const defaultRoll = rollSelectedTraits(basicTraits);
+
 function getTrait(traitList, name) { //trait names -> object
   for (let i = 0; i < traitList.length; i++) {
     if (traitList[i].name === name) {
