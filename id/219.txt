@@ -1,0 +1,1 @@
+PrimaryColor= lavender SecondaryColor= black EyeColor= gold PrimaryMarks= stripes SecondaryMarks= none Eyes= sleepy Shell= pinecone Legs= six Earhorns= jester Eyebrows= circle Nose= chomps Neck= tufty Cheek= axolotl Tail= soft Tertiary= none

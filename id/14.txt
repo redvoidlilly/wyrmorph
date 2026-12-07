@@ -1,0 +1,1 @@
+PrimaryColor= plum SecondaryColor= lightgrey EyeColor= grey PrimaryMarks= highstripe SecondaryMarks= mittens Eyes= wide Shell= stars Legs= floater Earhorns= pointy Eyebrows= ant Nose= whiskers Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= none

@@ -1,0 +1,5 @@
+PrimaryColor= mulberry SecondaryColor= plum EyeColor= violet PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= tassel Tertiary= halo
+
+PrimaryColor= red SecondaryColor= abyss EyeColor= pewter PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= heavy Tertiary= cherub
+
+PrimaryColor= fern SecondaryColor= charcoal EyeColor= black PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= pinecone Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= whirl Tertiary= scarf
