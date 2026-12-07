@@ -1,0 +1,5 @@
+PrimaryColor= olive SecondaryColor= radioactive EyeColor= copper PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= pinecone Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
+
+PrimaryColor= sage SecondaryColor= fern EyeColor= red PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
+
+PrimaryColor= lightgrey SecondaryColor= blue EyeColor= chestnut PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf

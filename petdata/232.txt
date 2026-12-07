@@ -1,0 +1,1 @@
+PrimaryColor= abyss SecondaryColor= purple EyeColor= maroon PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= pinecone Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none

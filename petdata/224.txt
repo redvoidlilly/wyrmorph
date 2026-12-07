@@ -1,5 +1,1 @@
 PrimaryColor= beige SecondaryColor= sage EyeColor= abyss PrimaryMarks= ripple SecondaryMarks= mittens Eyes= wide Shell= spectre Legs= swimmereets Earhorns= drake Eyebrows= circle Nose= bulbs Neck= tufty Cheek= axolotl Tail= tempura Tertiary= halo
-
-PrimaryColor= coral SecondaryColor= apricot EyeColor= haze PrimaryMarks= stripes SecondaryMarks= none Eyes= googly Shell= clouds Legs= swimmereets Earhorns= foxleaf Eyebrows= alien Nose= bulbs Neck= smooth Cheek= squishy Tail= superfluff Tertiary= wings
-
-PrimaryColor= licorice SecondaryColor= plum EyeColor= magenta PrimaryMarks= highstripe SecondaryMarks= underbelly Eyes= grump Shell= spectre Legs= floater Earhorns= drooped Eyebrows= circle Nose= bulbs Neck= floofy Cheek= axolotl Tail= whirl Tertiary= vines

@@ -1,0 +1,1 @@
+PrimaryColor= mulberry SecondaryColor= cordovan EyeColor= orchid PrimaryMarks= none SecondaryMarks= points Eyes= darkwide Shell= pinecone Legs= flipper Earhorns= deer Eyebrows= mothy Nose= whiskers Neck= floofy Cheek= axolotl Tail= soft Tertiary= cherub
