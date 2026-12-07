@@ -1,0 +1,1 @@
+PrimaryColor= abyss SecondaryColor= purple EyeColor= cyan PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none

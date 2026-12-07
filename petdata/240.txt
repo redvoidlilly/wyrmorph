@@ -1,0 +1,5 @@
+PrimaryColor= orchid SecondaryColor= blush EyeColor= coral PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
+
+PrimaryColor= apricot SecondaryColor= abyss EyeColor= chestnut PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= pins Tail= soft Tertiary= none
+
+PrimaryColor= licorice SecondaryColor= lavender EyeColor= coral PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf

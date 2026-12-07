@@ -1,0 +1,1 @@
+PrimaryColor= teal SecondaryColor= khaki EyeColor= red PrimaryMarks= ripple SecondaryMarks= cuffs Eyes= wide Shell= pinecone Legs= floater Earhorns= deer Eyebrows= v Nose= basic Neck= smooth Cheek= squishy Tail= fuzzed Tertiary= none
