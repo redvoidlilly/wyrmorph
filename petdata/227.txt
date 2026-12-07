@@ -1,0 +1,1 @@
+PrimaryColor= haze SecondaryColor= tan EyeColor= licorice PrimaryMarks= alternating SecondaryMarks= points Eyes= wide Shell= mossy Legs= swimmereets Earhorns= innocent Eyebrows= v Nose= whiskers Neck= tufty Cheek= axolotl Tail= fuzzed Tertiary= halo
