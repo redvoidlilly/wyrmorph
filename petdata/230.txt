@@ -1,5 +1,1 @@
-PrimaryColor= green SecondaryColor= periwinkle EyeColor= orchid PrimaryMarks= stripes SecondaryMarks= none Eyes= wide Shell= pinecone Legs= spider Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= xx121 Tertiary= none
-
-PrimaryColor= plum SecondaryColor= pink EyeColor= green PrimaryMarks= drip SecondaryMarks= none Eyes= wide Shell= stars Legs= flipper Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= nocturne
-
 PrimaryColor= orange SecondaryColor= red EyeColor= charcoal PrimaryMarks= core SecondaryMarks= none Eyes= wide Shell= stars Legs= swimmereets Earhorns= pointy Eyebrows= skull Nose= basic Neck= tufty Cheek= pins Tail= fishy Tertiary= none

@@ -1,0 +1,1 @@
+PrimaryColor= abyss SecondaryColor= periwinkle EyeColor= cream PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= mossy Legs= flipper Earhorns= pointy Eyebrows= ant Nose= bulbs Neck= tufty Cheek= tuft Tail= heavy Tertiary= none

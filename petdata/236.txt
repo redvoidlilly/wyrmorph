@@ -1,0 +1,1 @@
+PrimaryColor= jade SecondaryColor= radioactive EyeColor= tan PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= swimmereets Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf

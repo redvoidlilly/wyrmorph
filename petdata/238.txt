@@ -1,0 +1,5 @@
+PrimaryColor= yellow SecondaryColor= cream EyeColor= orchid PrimaryMarks= drip SecondaryMarks= none Eyes= darkwide Shell= pinecone Legs= six Earhorns= pointy Eyebrows= buge Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= bow
+
+PrimaryColor= darkgrey SecondaryColor= abyss EyeColor= gold PrimaryMarks= powder SecondaryMarks= none Eyes= sleepy Shell= isopod Legs= six Earhorns= pointy Eyebrows= alien Nose= basic Neck= tufty Cheek= pins Tail= soft Tertiary= none
+
+PrimaryColor= white SecondaryColor= sage EyeColor= gold PrimaryMarks= ripple SecondaryMarks= none Eyes= grump Shell= isopod Legs= six Earhorns= pointy Eyebrows= skull Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= none
