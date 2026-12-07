@@ -1,0 +1,5 @@
+PrimaryColor= apricot SecondaryColor= pewter EyeColor= sage PrimaryMarks= ripple SecondaryMarks= none Eyes= grump Shell= isopod Legs= flipper Earhorns= foxleaf Eyebrows= wing Nose= chomps Neck= floofy Cheek= pins Tail= tassel Tertiary= crownhalo
+
+PrimaryColor= radioactive SecondaryColor= jade EyeColor= amaranth PrimaryMarks= stitch SecondaryMarks= none Eyes= brightwide Shell= isopod Legs= swimmereets Earhorns= fluffy Eyebrows= ant Nose= bulbs Neck= smooth Cheek= pins Tail= tassel Tertiary= shedding
+
+PrimaryColor= haze SecondaryColor= black EyeColor= navy PrimaryMarks= flowers SecondaryMarks= none Eyes= darkwide Shell= clovers Legs= floater Earhorns= pointy Eyebrows= skull Nose= chomps Neck= leostar Cheek= axolotl Tail= fuzzed Tertiary= none

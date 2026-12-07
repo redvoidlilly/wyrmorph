@@ -1,5 +1,1 @@
-PrimaryColor= fern SecondaryColor= black EyeColor= lime PrimaryMarks= highstripe SecondaryMarks= points Eyes= googly Shell= stars Legs= flipper Earhorns= innocent Eyebrows= circle Nose= bulbs Neck= mothruff Cheek= axolotl Tail= tassel Tertiary= crystals
-
-PrimaryColor= maroon SecondaryColor= cream EyeColor= radioactive PrimaryMarks= core SecondaryMarks= points Eyes= wide Shell= isopod Legs= six Earhorns= puppy Eyebrows= wing Nose= whiskers Neck= leostar Cheek= squishy Tail= xx121 Tertiary= nocturne
-
 PrimaryColor= abyss SecondaryColor= blush EyeColor= blush PrimaryMarks= tips SecondaryMarks= mittens Eyes= brightwide Shell= clouds Legs= swimmereets Earhorns= deer Eyebrows= alien Nose= whiskers Neck= smooth Cheek= pins Tail= xx121 Tertiary= winglits

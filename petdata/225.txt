@@ -1,0 +1,1 @@
+PrimaryColor= chestnut SecondaryColor= ivory EyeColor= lime PrimaryMarks= alternating SecondaryMarks= none Eyes= grump Shell= clovers Legs= swimmereets Earhorns= deer Eyebrows= alien Nose= bulbs Neck= mothruff Cheek= pins Tail= fuzzed Tertiary= nocturne

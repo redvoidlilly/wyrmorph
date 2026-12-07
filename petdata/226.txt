@@ -1,0 +1,1 @@
+PrimaryColor= licorice SecondaryColor= periwinkle EyeColor= black PrimaryMarks= lowstripe SecondaryMarks= none Eyes= wide Shell= isopod Legs= flipper Earhorns= fluffy Eyebrows= skull Nose= basic Neck= smooth Cheek= pins Tail= heavy Tertiary= shedding

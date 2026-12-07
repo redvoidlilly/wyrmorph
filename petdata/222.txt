@@ -1,0 +1,5 @@
+PrimaryColor= blush SecondaryColor= yellow EyeColor= beige PrimaryMarks= none SecondaryMarks= socks Eyes= wide Shell= stars Legs= six Earhorns= foxleaf Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= fishy Tertiary= scarf
+
+PrimaryColor= cream SecondaryColor= grey EyeColor= navy PrimaryMarks= none SecondaryMarks= socks Eyes= sleepy Shell= stars Legs= six Earhorns= puppy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= fishy Tertiary= none
+
+PrimaryColor= olive SecondaryColor= radioactive EyeColor= yellow PrimaryMarks= none SecondaryMarks= underbelly Eyes= wide Shell= pinecone Legs= six Earhorns= drooped Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= none
