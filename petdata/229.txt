@@ -1,5 +1,1 @@
-PrimaryColor= chestnut SecondaryColor= lightgrey EyeColor= coral PrimaryMarks= alternating SecondaryMarks= socks Eyes= sleepy Shell= clouds Legs= six Earhorns= foxleaf Eyebrows= circle Nose= horn Neck= floofy Cheek= squishy Tail= soft Tertiary= nocturne
-
 PrimaryColor= ivory SecondaryColor= white EyeColor= licorice PrimaryMarks= tips SecondaryMarks= points Eyes= grump Shell= clovers Legs= swimmereets Earhorns= innocent Eyebrows= circle Nose= chomps Neck= leostar Cheek= squishy Tail= whirl Tertiary= none
-
-PrimaryColor= copper SecondaryColor= apricot EyeColor= purple PrimaryMarks= tips SecondaryMarks= cuffs Eyes= brightwide Shell= pinecone Legs= wyvern Earhorns= drooped Eyebrows= mothy Nose= horn Neck= floofy Cheek= axolotl Tail= stinger Tertiary= halo

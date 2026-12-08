@@ -1,0 +1,1 @@
+PrimaryColor= orange SecondaryColor= yellow EyeColor= grey PrimaryMarks= lowstripe SecondaryMarks= cuffs Eyes= wide Shell= clouds Legs= wyvern Earhorns= puppy Eyebrows= alien Nose= whiskers Neck= tufty Cheek= pins Tail= tassel Tertiary= bow

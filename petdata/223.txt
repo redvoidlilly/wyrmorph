@@ -1,1 +1,1 @@
-PrimaryColor= radioactive SecondaryColor= jade EyeColor= amaranth PrimaryMarks= stitch SecondaryMarks= none Eyes= brightwide Shell= isopod Legs= swimmereets Earhorns= fluffy Eyebrows= ant Nose= bulbs Neck= smooth Cheek= pins Tail= tassel Tertiary= shedding
+PrimaryColor= radioactive SecondaryColor= jade EyeColor= mango PrimaryMarks= stitch SecondaryMarks= none Eyes= brightwide Shell= isopod Legs= swimmereets Earhorns= fluffy Eyebrows= ant Nose= basic Neck= smooth Cheek= pins Tail= tassel Tertiary= bow

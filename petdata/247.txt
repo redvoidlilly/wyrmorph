@@ -1,0 +1,1 @@
+PrimaryColor= apricot SecondaryColor= white EyeColor= ivory PrimaryMarks= core SecondaryMarks= mittens Eyes= googly Shell= pinecone Legs= floater Earhorns= fluffy Eyebrows= v Nose= basic Neck= smooth Cheek= pins Tail= superfluff Tertiary= bow

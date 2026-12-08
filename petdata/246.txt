@@ -1,0 +1,1 @@
+PrimaryColor= radioactive SecondaryColor= darkgrey EyeColor= blush PrimaryMarks= lowstripe SecondaryMarks= underbelly Eyes= darkwide Shell= mossy Legs= swimmereets Earhorns= puppy Eyebrows= mothy Nose= chomps Neck= plated Cheek= axolotl Tail= whirl Tertiary= crownhalo
