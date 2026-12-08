@@ -1,0 +1,5 @@
+PrimaryColor= mulberry SecondaryColor= darkgrey EyeColor= abyss PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= stars Legs= six Earhorns= jester Eyebrows= skull Nose= whiskers Neck= tufty Cheek= pins Tail= soft Tertiary= none
+
+PrimaryColor= khaki SecondaryColor= pewter EyeColor= green PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= fluffy Eyebrows= v Nose= horn Neck= tufty Cheek= pins Tail= soft Tertiary= scarf
+
+PrimaryColor= sage SecondaryColor= cream EyeColor= olive PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= alien Nose= bulbs Neck= tufty Cheek= axolotl Tail= superfluff Tertiary= none
