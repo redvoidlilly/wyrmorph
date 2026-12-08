@@ -1,5 +1,1 @@
-PrimaryColor= maroon SecondaryColor= mulberry EyeColor= chestnut PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= stars Legs= six Earhorns= jester Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= bow
-
-PrimaryColor= skyblue SecondaryColor= lavender EyeColor= pink PrimaryMarks= stitch SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= tempura Tertiary= bow
-
 PrimaryColor= white SecondaryColor= pewter EyeColor= jade PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= nocturne

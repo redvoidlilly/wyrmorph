@@ -1,5 +1,1 @@
-PrimaryColor= charcoal SecondaryColor= fern EyeColor= abyss PrimaryMarks= stripes SecondaryMarks= socks Eyes= grump Shell= clouds Legs= flipper Earhorns= pointy Eyebrows= ant Nose= chomps Neck= plated Cheek= axolotl Tail= whirl Tertiary= scarf
-
 PrimaryColor= mango SecondaryColor= cordovan EyeColor= brown PrimaryMarks= core SecondaryMarks= socks Eyes= darkwide Shell= stars Legs= flipper Earhorns= puppy Eyebrows= mothy Nose= basic Neck= tufty Cheek= squishy Tail= xx121 Tertiary= bow
-
-PrimaryColor= black SecondaryColor= ivory EyeColor= cream PrimaryMarks= tips SecondaryMarks= cuffs Eyes= four Shell= isopod Legs= wyvern Earhorns= pointy Eyebrows= alien Nose= horn Neck= smooth Cheek= tuft Tail= stinger Tertiary= winglits

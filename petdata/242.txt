@@ -1,5 +1,1 @@
-PrimaryColor= beige SecondaryColor= blue EyeColor= green PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf
-
 PrimaryColor= licorice SecondaryColor= black EyeColor= olive PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
-
-PrimaryColor= copper SecondaryColor= khaki EyeColor= skyblue PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= pins Tail= soft Tertiary= none
