@@ -1,0 +1,1 @@
+PrimaryColor= periwinkle SecondaryColor= blue EyeColor= licorice PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= wyvern Earhorns= pointy Eyebrows= buge Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf

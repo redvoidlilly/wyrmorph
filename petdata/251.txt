@@ -1,5 +1,1 @@
 PrimaryColor= licorice SecondaryColor= lightgrey EyeColor= jade PrimaryMarks= drip SecondaryMarks= mittens Eyes= sleepy Shell= isopod Legs= wyvern Earhorns= deer Eyebrows= wing Nose= basic Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= scarf
-
-PrimaryColor= amaranth SecondaryColor= cordovan EyeColor= beige PrimaryMarks= stitch SecondaryMarks= underbelly Eyes= grump Shell= pinecone Legs= six Earhorns= foxleaf Eyebrows= wing Nose= chomps Neck= floofy Cheek= squishy Tail= xx121 Tertiary= bow
-
-PrimaryColor= blue SecondaryColor= haze EyeColor= copper PrimaryMarks= powder SecondaryMarks= cuffs Eyes= brightwide Shell= clouds Legs= flipper Earhorns= drake Eyebrows= v Nose= whiskers Neck= floofy Cheek= pins Tail= fuzzed Tertiary= vines

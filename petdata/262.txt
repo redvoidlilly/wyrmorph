@@ -1,0 +1,1 @@
+PrimaryColor= violet SecondaryColor= pewter EyeColor= darkgrey PrimaryMarks= stitch SecondaryMarks= none Eyes= wide Shell= isopod Legs= six Earhorns= pointy Eyebrows= wing Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
