@@ -1,0 +1,1 @@
+PrimaryColor= lavender SecondaryColor= white EyeColor= violet PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= floater Earhorns= fluffy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= none

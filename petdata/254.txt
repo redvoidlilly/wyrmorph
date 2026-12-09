@@ -1,0 +1,1 @@
+PrimaryColor= blush SecondaryColor= beige EyeColor= pewter PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= pinecone Legs= six Earhorns= foxleaf Eyebrows= mothy Nose= basic Neck= mothruff Cheek= axolotl Tail= tassel Tertiary= shedding

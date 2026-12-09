@@ -1,1 +1,1 @@
-PrimaryColor= lavender SecondaryColor= abyss EyeColor= pewter PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= stars Legs= six Earhorns= puppy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= heavy Tertiary= cherub
+PrimaryColor= lavender SecondaryColor= abyss EyeColor= pewter PrimaryMarks= none SecondaryMarks= cuffs Eyes= sleepy Shell= isopod Legs= six Earhorns= puppy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= heavy Tertiary= cherub

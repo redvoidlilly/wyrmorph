@@ -1,0 +1,1 @@
+PrimaryColor= maroon SecondaryColor= haze EyeColor= beige PrimaryMarks= none SecondaryMarks= none Eyes= darkwide Shell= stars Legs= six Earhorns= pointy Eyebrows= ant Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf

@@ -1,0 +1,1 @@
+PrimaryColor= chestnut SecondaryColor= periwinkle EyeColor= blush PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= flipper Earhorns= deer Eyebrows= circle Nose= basic Neck= tufty Cheek= squishy Tail= superfluff Tertiary= none

@@ -1,1 +1,1 @@
-PrimaryColor= black SecondaryColor= black EyeColor= teal PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= jester Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= scarf
+PrimaryColor= black SecondaryColor= black EyeColor= blush PrimaryMarks= none SecondaryMarks= none Eyes= grump Shell= stars Legs= six Earhorns= innocent Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= scarf

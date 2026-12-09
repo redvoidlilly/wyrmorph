@@ -1,0 +1,1 @@
+PrimaryColor= orange SecondaryColor= teal EyeColor= purple PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= clovers Legs= six Earhorns= innocent Eyebrows= skull Nose= whiskers Neck= tufty Cheek= tuft Tail= devil Tertiary= none
