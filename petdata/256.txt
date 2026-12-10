@@ -1,5 +1,1 @@
 PrimaryColor= teal SecondaryColor= haze EyeColor= teal PrimaryMarks= ripple SecondaryMarks= none Eyes= sleepy Shell= clovers Legs= six Earhorns= drake Eyebrows= circle Nose= chomps Neck= tufty Cheek= axolotl Tail= superfluff Tertiary= none
-
-PrimaryColor= blue SecondaryColor= black EyeColor= brown PrimaryMarks= stripes SecondaryMarks= none Eyes= grump Shell= clovers Legs= six Earhorns= drooped Eyebrows= circle Nose= chomps Neck= tufty Cheek= pins Tail= soft Tertiary= scarf
-
-PrimaryColor= olive SecondaryColor= copper EyeColor= chestnut PrimaryMarks= core SecondaryMarks= none Eyes= brightwide Shell= isopod Legs= six Earhorns= innocent Eyebrows= circle Nose= whiskers Neck= tufty Cheek= axolotl Tail= soft Tertiary= scarf

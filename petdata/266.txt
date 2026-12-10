@@ -1,0 +1,1 @@
+PrimaryColor= periwinkle SecondaryColor= black EyeColor= beige PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= spectre Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none

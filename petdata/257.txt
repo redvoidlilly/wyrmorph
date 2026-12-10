@@ -1,5 +1,1 @@
-PrimaryColor= pewter SecondaryColor= amaranth EyeColor= blush PrimaryMarks= powder SecondaryMarks= mittens Eyes= wide Shell= stars Legs= spider Earhorns= jester Eyebrows= circle Nose= whiskers Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf
-
-PrimaryColor= orange SecondaryColor= green EyeColor= lime PrimaryMarks= highstripe SecondaryMarks= underbelly Eyes= wide Shell= pinecone Legs= floater Earhorns= innocent Eyebrows= circle Nose= bulbs Neck= tufty Cheek= tuft Tail= soft Tertiary= none
-
 PrimaryColor= lavender SecondaryColor= beige EyeColor= sage PrimaryMarks= flowers SecondaryMarks= cuffs Eyes= wide Shell= stars Legs= flipper Earhorns= deer Eyebrows= circle Nose= chomps Neck= tufty Cheek= tuft Tail= soft Tertiary= bow

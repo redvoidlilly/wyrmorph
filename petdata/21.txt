@@ -1,0 +1,1 @@
+PrimaryColor= darkgrey SecondaryColor= cream EyeColor= brown PrimaryMarks= alternating SecondaryMarks= none Eyes= wide Shell= clouds Legs= six Earhorns= drake Eyebrows= v Nose= bulbs Neck= mothruff Cheek= tuft Tail= fuzzed Tertiary= bow
