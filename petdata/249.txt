@@ -1,5 +1,1 @@
-PrimaryColor= ivory SecondaryColor= charcoal EyeColor= periwinkle PrimaryMarks= core SecondaryMarks= cuffs Eyes= wide Shell= isopod Legs= wyvern Earhorns= foxleaf Eyebrows= circle Nose= whiskers Neck= leostar Cheek= squishy Tail= soft Tertiary= crownhalo
-
 PrimaryColor= darkgrey SecondaryColor= licorice EyeColor= pink PrimaryMarks= stitch SecondaryMarks= cuffs Eyes= grump Shell= spectre Legs= swimmereets Earhorns= drooped Eyebrows= v Nose= whiskers Neck= leostar Cheek= squishy Tail= devil Tertiary= scarf
-
-PrimaryColor= purple SecondaryColor= coral EyeColor= copper PrimaryMarks= alternating SecondaryMarks= none Eyes= wide Shell= clovers Legs= flipper Earhorns= foxleaf Eyebrows= skull Nose= chomps Neck= leostar Cheek= pins Tail= stinger Tertiary= nocturne

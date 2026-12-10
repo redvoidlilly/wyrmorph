@@ -1,1 +1,1 @@
-PrimaryColor= licorice SecondaryColor= black EyeColor= olive PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
+PrimaryColor= licorice SecondaryColor= black EyeColor= magenta PrimaryMarks= ripple SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= skull Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
