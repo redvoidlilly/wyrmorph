@@ -1,5 +1,1 @@
-PrimaryColor= violet SecondaryColor= navy EyeColor= charcoal PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
-
 PrimaryColor= red SecondaryColor= grey EyeColor= cream PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
-
-PrimaryColor= black SecondaryColor= pewter EyeColor= mulberry PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= bow
