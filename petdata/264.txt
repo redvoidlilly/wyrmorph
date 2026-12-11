@@ -1,5 +1,1 @@
 PrimaryColor= grey SecondaryColor= black EyeColor= mulberry PrimaryMarks= none SecondaryMarks= cuffs Eyes= wide Shell= stars Legs= six Earhorns= drooped Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= sprouts
-
-PrimaryColor= fern SecondaryColor= lime EyeColor= violet PrimaryMarks= none SecondaryMarks= socks Eyes= wide Shell= stars Legs= six Earhorns= foxleaf Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= scarf
-
-PrimaryColor= black SecondaryColor= beige EyeColor= licorice PrimaryMarks= none SecondaryMarks= underbelly Eyes= sleepy Shell= stars Legs= six Earhorns= drake Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= winglits

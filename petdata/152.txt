@@ -1,1 +1,1 @@
-PrimaryColor= charcoal SecondaryColor= fern EyeColor= charcoal PrimaryMarks= none SecondaryMarks= none Eyes= grump Shell= mossy Legs= wyvern Earhorns= pointy Eyebrows= circle Nose= basic Neck= mothruff Cheek= axolotl Tail= tempura Tertiary= none
+PrimaryColor= charcoal SecondaryColor= grey EyeColor= charcoal PrimaryMarks= none SecondaryMarks= none Eyes= grump Shell= clovers Legs= swimmereets Earhorns= pointy Eyebrows= circle Nose= basic Neck= mothruff Cheek= axolotl Tail= fuzzed Tertiary= none

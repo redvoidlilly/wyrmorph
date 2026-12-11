@@ -1,5 +1,1 @@
 PrimaryColor= lightgrey SecondaryColor= darkgrey EyeColor= beige PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= puppy Eyebrows= alien Nose= gar Neck= plated Cheek= tuft Tail= stinger Tertiary= scarf
-
-PrimaryColor= blush SecondaryColor= charcoal EyeColor= gold PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= foxleaf Eyebrows= skull Nose= whiskers Neck= plated Cheek= pins Tail= xx121 Tertiary= none
-
-PrimaryColor= teal SecondaryColor= tan EyeColor= skyblue PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= pinecone Legs= six Earhorns= jester Eyebrows= alien Nose= horn Neck= floofy Cheek= tuft Tail= fishy Tertiary= none
