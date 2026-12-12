@@ -1,0 +1,5 @@
+PrimaryColor= magenta SecondaryColor= black EyeColor= cream PrimaryMarks= none SecondaryMarks= none Eyes= googly Shell= clovers Legs= six Earhorns= pointy Eyebrows= skull Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf
+
+PrimaryColor= copper SecondaryColor= brown EyeColor= khaki PrimaryMarks= none SecondaryMarks= none Eyes= darkwide Shell= mossy Legs= six Earhorns= pointy Eyebrows= alien Nose= basic Neck= tufty Cheek= pins Tail= soft Tertiary= none
+
+PrimaryColor= beige SecondaryColor= purple EyeColor= lime PrimaryMarks= none SecondaryMarks= none Eyes= four Shell= clouds Legs= six Earhorns= pointy Eyebrows= wing Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf

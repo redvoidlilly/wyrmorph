@@ -1,1 +1,1 @@
-PrimaryColor= tan SecondaryColor= olive EyeColor= mango PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= pinecone Legs= six Earhorns= fluffy Eyebrows= circle Nose= basic Neck= tufty Cheek= pins Tail= heavy Tertiary= none
+PrimaryColor= tan SecondaryColor= apricot EyeColor= mango PrimaryMarks= none SecondaryMarks= none Eyes= sleepy Shell= pinecone Legs= six Earhorns= fluffy Eyebrows= circle Nose= basic Neck= tufty Cheek= pins Tail= devil Tertiary= wings

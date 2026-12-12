@@ -1,5 +1,1 @@
-PrimaryColor= mango SecondaryColor= orchid EyeColor= plum PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= drooped Eyebrows= wing Nose= basic Neck= tufty Cheek= pins Tail= soft Tertiary= none
-
 PrimaryColor= brown SecondaryColor= sage EyeColor= cyan PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= deer Eyebrows= ant Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= scarf
-
-PrimaryColor= periwinkle SecondaryColor= apricot EyeColor= purple PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= innocent Eyebrows= mothy Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= bow

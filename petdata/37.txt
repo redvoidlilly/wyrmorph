@@ -1,0 +1,1 @@
+PrimaryColor= purple SecondaryColor= lime EyeColor= cyan PrimaryMarks= ripple SecondaryMarks= none Eyes= brightwide Shell= clovers Legs= six Earhorns= jester Eyebrows= circle Nose= chomps Neck= mothruff Cheek= axolotl Tail= tassel Tertiary= crystals
