@@ -1,1 +1,1 @@
-PrimaryColor= licorice SecondaryColor= lightgrey EyeColor= jade PrimaryMarks= drip SecondaryMarks= mittens Eyes= sleepy Shell= isopod Legs= wyvern Earhorns= deer Eyebrows= wing Nose= basic Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= scarf
+PrimaryColor= licorice SecondaryColor= lightgrey EyeColor= cyan PrimaryMarks= drip SecondaryMarks= mittens Eyes= grump Shell= isopod Legs= wyvern Earhorns= deer Eyebrows= wing Nose= whiskers Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= scarf
