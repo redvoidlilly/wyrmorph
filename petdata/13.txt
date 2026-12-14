@@ -1,1 +1,1 @@
-PrimaryColor= maroon SecondaryColor= ivory EyeColor= navy PrimaryMarks= lowstripe SecondaryMarks= socks Eyes= wide Shell= stars Legs= six Earhorns= fluffy Eyebrows= ant Nose= whisker Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= halo
+PrimaryColor= maroon SecondaryColor= charcoal EyeColor= mango PrimaryMarks= stitch SecondaryMarks= socks Eyes= brightwide Shell= stars Legs= six Earhorns= fluffy Eyebrows= ant Nose= whiskers Neck= tufty Cheek= tuft Tail= fuzzed Tertiary= halo

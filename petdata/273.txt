@@ -1,0 +1,1 @@
+PrimaryColor= ivory SecondaryColor= ivory EyeColor= brown PrimaryMarks= tips SecondaryMarks= points Eyes= brightwide Shell= clouds Legs= flipper Earhorns= fluffy Eyebrows= ant Nose= whiskers Neck= mothruff Cheek= axolotl Tail= soft Tertiary= bow
