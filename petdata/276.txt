@@ -1,5 +1,1 @@
-PrimaryColor= abyss SecondaryColor= magenta EyeColor= amaranth PrimaryMarks= stripes SecondaryMarks= mittens Eyes= grump Shell= stars Legs= flipper Earhorns= fluffy Eyebrows= ant Nose= chomps Neck= plated Cheek= axolotl Tail= tempura Tertiary= dragon
-
-PrimaryColor= teal SecondaryColor= ivory EyeColor= fern PrimaryMarks= powder SecondaryMarks= mittens Eyes= grump Shell= isopod Legs= spider Earhorns= puppy Eyebrows= ant Nose= whiskers Neck= smooth Cheek= tuft Tail= whirl Tertiary= sprouts
-
-PrimaryColor= yellow SecondaryColor= charcoal EyeColor= beige PrimaryMarks= lowstripe SecondaryMarks= socks Eyes= sleepy Shell= stars Legs= swimmereets Earhorns= jester Eyebrows= alien Nose= basic Neck= plated Cheek= tuft Tail= xx121 Tertiary= shedding
+PrimaryColor= grey SecondaryColor= grey EyeColor= grey PrimaryMarks= none SecondaryMarks= none Eyes= wide Shell= stars Legs= six Earhorns= pointy Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= soft Tertiary= none
