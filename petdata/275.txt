@@ -1,0 +1,5 @@
+PrimaryColor= olive SecondaryColor= radioactive EyeColor= fern PrimaryMarks= flowers SecondaryMarks= cuffs Eyes= wide Shell= stars Legs= spider Earhorns= deer Eyebrows= wing Nose= basic Neck= smooth Cheek= axolotl Tail= tassel Tertiary= bow
+
+PrimaryColor= blush SecondaryColor= lightgrey EyeColor= licorice PrimaryMarks= ripple SecondaryMarks= cuffs Eyes= brightwide Shell= pinecone Legs= floater Earhorns= deer Eyebrows= alien Nose= whiskers Neck= plated Cheek= pins Tail= whirl Tertiary= winglits
+
+PrimaryColor= navy SecondaryColor= orange EyeColor= blush PrimaryMarks= alternating SecondaryMarks= points Eyes= darkwide Shell= stars Legs= six Earhorns= innocent Eyebrows= alien Nose= bulbs Neck= mothruff Cheek= pins Tail= stinger Tertiary= sprouts
