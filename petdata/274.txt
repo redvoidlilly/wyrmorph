@@ -1,0 +1,5 @@
+PrimaryColor= khaki SecondaryColor= olive EyeColor= white PrimaryMarks= lowstripe SecondaryMarks= cuffs Eyes= sleepy Shell= clouds Legs= wyvern Earhorns= drake Eyebrows= wing Nose= gar Neck= plated Cheek= pins Tail= tempura Tertiary= halo
+
+PrimaryColor= licorice SecondaryColor= skyblue EyeColor= pink PrimaryMarks= tips SecondaryMarks= underbelly Eyes= four Shell= spectre Legs= flipper Earhorns= foxleaf Eyebrows= v Nose= horn Neck= floofy Cheek= tuft Tail= tassel Tertiary= crownhalo
+
+PrimaryColor= darkgrey SecondaryColor= grey EyeColor= coral PrimaryMarks= none SecondaryMarks= underbelly Eyes= googly Shell= clovers Legs= floater Earhorns= drooped Eyebrows= ant Nose= chomps Neck= smooth Cheek= tuft Tail= soft Tertiary= scarf
