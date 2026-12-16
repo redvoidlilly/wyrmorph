@@ -1,0 +1,5 @@
+PrimaryColor= cordovan SecondaryColor= coral EyeColor= lime PrimaryMarks= alternating SecondaryMarks= underbelly Eyes= grump Shell= isopod Legs= floater Earhorns= drake Eyebrows= alien Nose= basic Neck= tufty Cheek= pins Tail= fishy Tertiary= nocturne
+
+PrimaryColor= pink SecondaryColor= haze EyeColor= beige PrimaryMarks= powder SecondaryMarks= underbelly Eyes= brightwide Shell= clouds Legs= flipper Earhorns= pointy Eyebrows= ant Nose= chomps Neck= floofy Cheek= pins Tail= soft Tertiary= bow
+
+PrimaryColor= blue SecondaryColor= ivory EyeColor= cordovan PrimaryMarks= stripes SecondaryMarks= none Eyes= sleepy Shell= clouds Legs= wyvern Earhorns= drooped Eyebrows= buge Nose= chomps Neck= floofy Cheek= pins Tail= soft Tertiary= wings

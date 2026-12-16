@@ -1,5 +1,1 @@
-PrimaryColor= fern SecondaryColor= cream EyeColor= navy PrimaryMarks= powder SecondaryMarks= cuffs Eyes= grump Shell= stars Legs= six Earhorns= jester Eyebrows= buge Nose= basic Neck= plated Cheek= axolotl Tail= heavy Tertiary= wings
-
 PrimaryColor= skyblue SecondaryColor= copper EyeColor= jade PrimaryMarks= stripes SecondaryMarks= mittens Eyes= sleepy Shell= spectre Legs= six Earhorns= puppy Eyebrows= alien Nose= bulbs Neck= plated Cheek= axolotl Tail= soft Tertiary= nocturne
-
-PrimaryColor= pink SecondaryColor= apricot EyeColor= brown PrimaryMarks= drip SecondaryMarks= cuffs Eyes= four Shell= clouds Legs= six Earhorns= jester Eyebrows= alien Nose= horn Neck= leostar Cheek= squishy Tail= whirl Tertiary= vines

@@ -1,0 +1,5 @@
+PrimaryColor= sage SecondaryColor= apricot EyeColor= gold PrimaryMarks= stitch SecondaryMarks= underbelly Eyes= four Shell= spectre Legs= flipper Earhorns= puppy Eyebrows= ant Nose= horn Neck= mothruff Cheek= pins Tail= tempura Tertiary= winglits
+
+PrimaryColor= lavender SecondaryColor= charcoal EyeColor= brown PrimaryMarks= stripes SecondaryMarks= socks Eyes= sleepy Shell= spectre Legs= swimmereets Earhorns= puppy Eyebrows= mothy Nose= horn Neck= leostar Cheek= pins Tail= xx121 Tertiary= bow
+
+PrimaryColor= white SecondaryColor= violet EyeColor= orange PrimaryMarks= stripes SecondaryMarks= mittens Eyes= darkwide Shell= clovers Legs= six Earhorns= drooped Eyebrows= skull Nose= chomps Neck= plated Cheek= pins Tail= fishy Tertiary= nocturne

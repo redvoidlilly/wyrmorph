@@ -1,0 +1,5 @@
+PrimaryColor= charcoal SecondaryColor= abyss EyeColor= darkgrey PrimaryMarks= tips SecondaryMarks= socks Eyes= darkwide Shell= mossy Legs= floater Earhorns= innocent Eyebrows= buge Nose= chomps Neck= floofy Cheek= pins Tail= fishy Tertiary= halo
+
+PrimaryColor= coral SecondaryColor= tan EyeColor= abyss PrimaryMarks= ripple SecondaryMarks= underbelly Eyes= brightwide Shell= pinecone Legs= six Earhorns= jester Eyebrows= alien Nose= bulbs Neck= mothruff Cheek= squishy Tail= tassel Tertiary= vines
+
+PrimaryColor= lightgrey SecondaryColor= lightgrey EyeColor= haze PrimaryMarks= stitch SecondaryMarks= cuffs Eyes= wide Shell= mossy Legs= floater Earhorns= jester Eyebrows= circle Nose= basic Neck= mothruff Cheek= tuft Tail= fishy Tertiary= vines
