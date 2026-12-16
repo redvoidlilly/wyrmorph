@@ -1,0 +1,1 @@
+PrimaryColor= grey SecondaryColor= lime EyeColor= gold PrimaryMarks= stitch SecondaryMarks= none Eyes= sleepy Shell= pinecone Legs= floater Earhorns= drooped Eyebrows= alien Nose= bulbs Neck= floofy Cheek= axolotl Tail= fuzzed Tertiary= bow

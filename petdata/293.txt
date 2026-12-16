@@ -1,0 +1,5 @@
+PrimaryColor= beige SecondaryColor= sage EyeColor= brown PrimaryMarks= stripes SecondaryMarks= socks Eyes= grump Shell= clouds Legs= flipper Earhorns= drooped Eyebrows= v Nose= bulbs Neck= floofy Cheek= axolotl Tail= whirl Tertiary= nocturne
+
+PrimaryColor= blush SecondaryColor= charcoal EyeColor= khaki PrimaryMarks= stripes SecondaryMarks= socks Eyes= wide Shell= isopod Legs= flipper Earhorns= pointy Eyebrows= ant Nose= bulbs Neck= mothruff Cheek= axolotl Tail= stinger Tertiary= cherub
+
+PrimaryColor= cyan SecondaryColor= periwinkle EyeColor= orange PrimaryMarks= stitch SecondaryMarks= none Eyes= darkwide Shell= isopod Legs= flipper Earhorns= drooped Eyebrows= v Nose= bulbs Neck= leostar Cheek= squishy Tail= heavy Tertiary= bow

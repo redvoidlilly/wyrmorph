@@ -1,0 +1,1 @@
+PrimaryColor= mulberry SecondaryColor= charcoal EyeColor= darkgrey PrimaryMarks= highstripe SecondaryMarks= mittens Eyes= sleepy Shell= stars Legs= floater Earhorns= drooped Eyebrows= ant Nose= basic Neck= floofy Cheek= axolotl Tail= tempura Tertiary= wings

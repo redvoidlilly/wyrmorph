@@ -1,0 +1,1 @@
+PrimaryColor= khaki SecondaryColor= plum EyeColor= violet PrimaryMarks= flowers SecondaryMarks= points Eyes= brightwide Shell= spectre Legs= wyvern Earhorns= drake Eyebrows= alien Nose= basic Neck= tufty Cheek= axolotl Tail= tassel Tertiary= none

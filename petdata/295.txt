@@ -1,0 +1,1 @@
+PrimaryColor= ivory SecondaryColor= teal EyeColor= copper PrimaryMarks= tips SecondaryMarks= underbelly Eyes= brightwide Shell= spectre Legs= six Earhorns= puppy Eyebrows= circle Nose= chomps Neck= leostar Cheek= squishy Tail= xx121 Tertiary= crownhalo

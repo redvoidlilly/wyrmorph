@@ -1,0 +1,1 @@
+PrimaryColor= cordovan SecondaryColor= coral EyeColor= coral PrimaryMarks= ripple SecondaryMarks= points Eyes= four Shell= spectre Legs= six Earhorns= pointy Eyebrows= circle Nose= gar Neck= plated Cheek= tuft Tail= heavy Tertiary= bow

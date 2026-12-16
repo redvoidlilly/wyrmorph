@@ -1,0 +1,5 @@
+PrimaryColor= navy SecondaryColor= orchid EyeColor= khaki PrimaryMarks= powder SecondaryMarks= mittens Eyes= sleepy Shell= clovers Legs= wyvern Earhorns= foxleaf Eyebrows= circle Nose= basic Neck= mothruff Cheek= tuft Tail= superfluff Tertiary= shedding
+
+PrimaryColor= coral SecondaryColor= red EyeColor= licorice PrimaryMarks= stripes SecondaryMarks= socks Eyes= sleepy Shell= spectre Legs= wyvern Earhorns= jester Eyebrows= alien Nose= basic Neck= tufty Cheek= pins Tail= tassel Tertiary= winglits
+
+PrimaryColor= darkgrey SecondaryColor= darkgrey EyeColor= cream PrimaryMarks= flowers SecondaryMarks= points Eyes= brightwide Shell= pinecone Legs= swimmereets Earhorns= deer Eyebrows= skull Nose= horn Neck= plated Cheek= pins Tail= xx121 Tertiary= dragon

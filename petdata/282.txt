@@ -1,0 +1,5 @@
+PrimaryColor= purple SecondaryColor= blush EyeColor= chestnut PrimaryMarks= stitch SecondaryMarks= underbelly Eyes= four Shell= pinecone Legs= spider Earhorns= fluffy Eyebrows= v Nose= horn Neck= tufty Cheek= squishy Tail= xx121 Tertiary= dragon
+
+PrimaryColor= maroon SecondaryColor= beige EyeColor= fern PrimaryMarks= alternating SecondaryMarks= cuffs Eyes= brightwide Shell= clovers Legs= flipper Earhorns= puppy Eyebrows= wing Nose= basic Neck= mothruff Cheek= axolotl Tail= stinger Tertiary= nocturne
+
+PrimaryColor= pewter SecondaryColor= licorice EyeColor= violet PrimaryMarks= lowstripe SecondaryMarks= underbelly Eyes= sleepy Shell= clovers Legs= floater Earhorns= jester Eyebrows= v Nose= whiskers Neck= leostar Cheek= axolotl Tail= stinger Tertiary= crownhalo

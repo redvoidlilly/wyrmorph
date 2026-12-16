@@ -1,0 +1,1 @@
+PrimaryColor= grey SecondaryColor= black EyeColor= plum PrimaryMarks= stripes SecondaryMarks= underbelly Eyes= grump Shell= clouds Legs= floater Earhorns= drooped Eyebrows= circle Nose= chomps Neck= plated Cheek= tuft Tail= stinger Tertiary= bow

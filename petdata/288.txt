@@ -1,0 +1,1 @@
+PrimaryColor= green SecondaryColor= haze EyeColor= periwinkle PrimaryMarks= ripple SecondaryMarks= underbelly Eyes= darkwide Shell= stars Legs= floater Earhorns= drake Eyebrows= skull Nose= whiskers Neck= mothruff Cheek= squishy Tail= devil Tertiary= bow

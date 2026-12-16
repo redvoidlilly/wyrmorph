@@ -1,0 +1,5 @@
+PrimaryColor= cream SecondaryColor= gold EyeColor= blue PrimaryMarks= stitch SecondaryMarks= mittens Eyes= wide Shell= isopod Legs= wyvern Earhorns= innocent Eyebrows= alien Nose= whiskers Neck= mothruff Cheek= pins Tail= whirl Tertiary= sprouts
+
+PrimaryColor= amaranth SecondaryColor= licorice EyeColor= charcoal PrimaryMarks= drip SecondaryMarks= none Eyes= sleepy Shell= spectre Legs= floater Earhorns= deer Eyebrows= v Nose= horn Neck= tufty Cheek= axolotl Tail= tassel Tertiary= halo
+
+PrimaryColor= abyss SecondaryColor= blue EyeColor= lime PrimaryMarks= flowers SecondaryMarks= socks Eyes= grump Shell= spectre Legs= spider Earhorns= foxleaf Eyebrows= ant Nose= horn Neck= plated Cheek= axolotl Tail= fishy Tertiary= crystals
