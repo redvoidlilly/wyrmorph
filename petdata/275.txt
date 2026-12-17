@@ -1,1 +1,1 @@
-PrimaryColor= blush SecondaryColor= lightgrey EyeColor= licorice PrimaryMarks= ripple SecondaryMarks= cuffs Eyes= brightwide Shell= pinecone Legs= floater Earhorns= deer Eyebrows= alien Nose= whiskers Neck= plated Cheek= pins Tail= whirl Tertiary= winglits
+PrimaryColor= cordovan SecondaryColor= lightgrey EyeColor= licorice PrimaryMarks= ripple SecondaryMarks= cuffs Eyes= brightwide Shell= pinecone Legs= floater Earhorns= deer Eyebrows= alien Nose= whiskers Neck= plated Cheek= pins Tail= whirl Tertiary= winglits

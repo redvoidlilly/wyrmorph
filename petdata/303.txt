@@ -1,5 +1,1 @@
-PrimaryColor= purple SecondaryColor= licorice EyeColor= copper PrimaryMarks= lowstripe SecondaryMarks= mittens Eyes= darkwide Shell= clovers Legs= floater Earhorns= pointy Eyebrows= skull Nose= horn Neck= plated Cheek= pins Tail= fishy Tertiary= bow
-
-PrimaryColor= blue SecondaryColor= ivory EyeColor= plum PrimaryMarks= stripes SecondaryMarks= socks Eyes= sleepy Shell= pinecone Legs= spider Earhorns= foxleaf Eyebrows= wing Nose= basic Neck= mothruff Cheek= tuft Tail= whirl Tertiary= crystals
-
-PrimaryColor= lightgrey SecondaryColor= orange EyeColor= purple PrimaryMarks= drip SecondaryMarks= socks Eyes= wide Shell= isopod Legs= six Earhorns= fluffy Eyebrows= ant Nose= chomps Neck= mothruff Cheek= pins Tail= whirl Tertiary= none
+PrimaryColor= purple SecondaryColor= licorice EyeColor= copper PrimaryMarks= lowstripe SecondaryMarks= mittens Eyes= darkwide Shell= clovers Legs= floater Earhorns= pointy Eyebrows= skull Nose= basic Neck= plated Cheek= pins Tail= fishy Tertiary= bow
