@@ -1,5 +1,1 @@
-PrimaryColor= grey SecondaryColor= pewter EyeColor= ivory PrimaryMarks= highstripe SecondaryMarks= cuffs Eyes= wide Shell= isopod Legs= swimmereets Earhorns= jester Eyebrows= mothy Nose= bulbs Neck= smooth Cheek= axolotl Tail= fishy Tertiary= shedding
-
 PrimaryColor= lightgrey SecondaryColor= darkgrey EyeColor= lavender PrimaryMarks= tips SecondaryMarks= points Eyes= four Shell= pinecone Legs= wyvern Earhorns= foxleaf Eyebrows= v Nose= basic Neck= smooth Cheek= axolotl Tail= superfluff Tertiary= crystals
-
-PrimaryColor= orange SecondaryColor= haze EyeColor= maroon PrimaryMarks= ripple SecondaryMarks= mittens Eyes= brightwide Shell= mossy Legs= flipper Earhorns= innocent Eyebrows= v Nose= horn Neck= mothruff Cheek= axolotl Tail= heavy Tertiary= crownhalo

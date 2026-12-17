@@ -1,0 +1,5 @@
+PrimaryColor= darkgrey SecondaryColor= orchid EyeColor= khaki PrimaryMarks= stripes SecondaryMarks= socks Eyes= darkwide Shell= stars Legs= spider Earhorns= foxleaf Eyebrows= circle Nose= whiskers Neck= floofy Cheek= tuft Tail= heavy Tertiary= none
+
+PrimaryColor= red SecondaryColor= charcoal EyeColor= licorice PrimaryMarks= ripple SecondaryMarks= cuffs Eyes= grump Shell= clovers Legs= wyvern Earhorns= jester Eyebrows= alien Nose= chomps Neck= floofy Cheek= squishy Tail= tassel Tertiary= bow
+
+PrimaryColor= mango SecondaryColor= coral EyeColor= copper PrimaryMarks= stitch SecondaryMarks= mittens Eyes= sleepy Shell= clouds Legs= flipper Earhorns= pointy Eyebrows= wing Nose= gar Neck= tufty Cheek= tuft Tail= soft Tertiary= wings

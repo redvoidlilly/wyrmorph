@@ -1,0 +1,5 @@
+PrimaryColor= orange SecondaryColor= cyan EyeColor= pink PrimaryMarks= highstripe SecondaryMarks= underbelly Eyes= brightwide Shell= clovers Legs= swimmereets Earhorns= jester Eyebrows= wing Nose= horn Neck= plated Cheek= tuft Tail= whirl Tertiary= cherub
+
+PrimaryColor= pewter SecondaryColor= charcoal EyeColor= gold PrimaryMarks= ripple SecondaryMarks= underbelly Eyes= grump Shell= isopod Legs= floater Earhorns= puppy Eyebrows= circle Nose= bulbs Neck= plated Cheek= tuft Tail= superfluff Tertiary= none
+
+PrimaryColor= yellow SecondaryColor= gold EyeColor= green PrimaryMarks= powder SecondaryMarks= mittens Eyes= darkwide Shell= clovers Legs= wyvern Earhorns= deer Eyebrows= circle Nose= whiskers Neck= leostar Cheek= squishy Tail= tempura Tertiary= crystals

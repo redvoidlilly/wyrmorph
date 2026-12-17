@@ -1,0 +1,1 @@
+PrimaryColor= apricot SecondaryColor= black EyeColor= darkgrey PrimaryMarks= alternating SecondaryMarks= points Eyes= wide Shell= isopod Legs= flipper Earhorns= drake Eyebrows= circle Nose= chomps Neck= mothruff Cheek= tuft Tail= soft Tertiary= sprouts

@@ -1,5 +1,1 @@
-PrimaryColor= grey SecondaryColor= mango EyeColor= blush PrimaryMarks= tips SecondaryMarks= points Eyes= sleepy Shell= mossy Legs= spider Earhorns= puppy Eyebrows= mothy Nose= whiskers Neck= leostar Cheek= squishy Tail= tassel Tertiary= dragon
-
-PrimaryColor= abyss SecondaryColor= darkgrey EyeColor= ivory PrimaryMarks= stitch SecondaryMarks= cuffs Eyes= darkwide Shell= clouds Legs= swimmereets Earhorns= deer Eyebrows= alien Nose= bulbs Neck= mothruff Cheek= pins Tail= soft Tertiary= sprouts
-
 PrimaryColor= maroon SecondaryColor= ivory EyeColor= cyan PrimaryMarks= highstripe SecondaryMarks= points Eyes= sleepy Shell= clovers Legs= wyvern Earhorns= puppy Eyebrows= v Nose= gar Neck= mothruff Cheek= pins Tail= fuzzed Tertiary= shedding

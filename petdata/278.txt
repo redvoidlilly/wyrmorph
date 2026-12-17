@@ -1,5 +1,1 @@
 PrimaryColor= tan SecondaryColor= brown EyeColor= teal PrimaryMarks= highstripe SecondaryMarks= socks Eyes= darkwide Shell= stars Legs= six Earhorns= foxleaf Eyebrows= circle Nose= chomps Neck= tufty Cheek= pins Tail= superfluff Tertiary= dragon
-
-PrimaryColor= mulberry SecondaryColor= white EyeColor= ivory PrimaryMarks= alternating SecondaryMarks= cuffs Eyes= wide Shell= pinecone Legs= spider Earhorns= fluffy Eyebrows= ant Nose= whiskers Neck= smooth Cheek= axolotl Tail= tassel Tertiary= shedding
-
-PrimaryColor= haze SecondaryColor= periwinkle EyeColor= amaranth PrimaryMarks= tips SecondaryMarks= cuffs Eyes= sleepy Shell= stars Legs= flipper Earhorns= drake Eyebrows= alien Nose= horn Neck= mothruff Cheek= pins Tail= superfluff Tertiary= crystals

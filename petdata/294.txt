@@ -1,5 +1,1 @@
-PrimaryColor= lightgrey SecondaryColor= maroon EyeColor= cyan PrimaryMarks= highstripe SecondaryMarks= points Eyes= darkwide Shell= clouds Legs= six Earhorns= drooped Eyebrows= wing Nose= basic Neck= plated Cheek= squishy Tail= whirl Tertiary= scarf
-
-PrimaryColor= olive SecondaryColor= white EyeColor= tan PrimaryMarks= flowers SecondaryMarks= none Eyes= darkwide Shell= stars Legs= wyvern Earhorns= drooped Eyebrows= ant Nose= horn Neck= tufty Cheek= axolotl Tail= heavy Tertiary= halo
-
 PrimaryColor= amaranth SecondaryColor= teal EyeColor= maroon PrimaryMarks= lowstripe SecondaryMarks= underbelly Eyes= googly Shell= spectre Legs= swimmereets Earhorns= fluffy Eyebrows= skull Nose= chomps Neck= floofy Cheek= tuft Tail= heavy Tertiary= shedding
