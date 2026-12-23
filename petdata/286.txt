@@ -1,5 +1,1 @@
-PrimaryColor= white SecondaryColor= chestnut EyeColor= sage PrimaryMarks= powder SecondaryMarks= points Eyes= grump Shell= mossy Legs= flipper Earhorns= jester Eyebrows= circle Nose= bulbs Neck= tufty Cheek= pins Tail= xx121 Tertiary= vines
-
 PrimaryColor= ivory SecondaryColor= grey EyeColor= jade PrimaryMarks= lowstripe SecondaryMarks= mittens Eyes= googly Shell= spectre Legs= flipper Earhorns= jester Eyebrows= ant Nose= horn Neck= leostar Cheek= tuft Tail= whirl Tertiary= crownhalo
-
-PrimaryColor= lavender SecondaryColor= purple EyeColor= abyss PrimaryMarks= highstripe SecondaryMarks= none Eyes= grump Shell= clovers Legs= floater Earhorns= pointy Eyebrows= mothy Nose= chomps Neck= leostar Cheek= tuft Tail= whirl Tertiary= cherub
