@@ -1,0 +1,5 @@
+PrimaryColor= maroon SecondaryColor= licorice EyeColor= yellow PrimaryMarks= flowers SecondaryMarks= mittens Eyes= googly Shell= isopod Legs= swimmereets Earhorns= pointy Eyebrows= mothy Nose= basic Neck= floofy Cheek= squishy Tail= stinger Tertiary= none
+
+PrimaryColor= cyan SecondaryColor= cream EyeColor= darkgrey PrimaryMarks= stripes SecondaryMarks= mittens Eyes= googly Shell= pinecone Legs= spider Earhorns= drake Eyebrows= wing Nose= whiskers Neck= mothruff Cheek= tuft Tail= heavy Tertiary= sprouts
+
+PrimaryColor= abyss SecondaryColor= grey EyeColor= violet PrimaryMarks= lowstripe SecondaryMarks= underbelly Eyes= sleepy Shell= clovers Legs= floater Earhorns= pointy Eyebrows= alien Nose= horn Neck= plated Cheek= axolotl Tail= soft Tertiary= bow
