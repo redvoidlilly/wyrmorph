@@ -1,0 +1,5 @@
+PrimaryColor= mango SecondaryColor= lavender EyeColor= chestnut PrimaryMarks= none SecondaryMarks= mittens Eyes= googly Shell= stars Legs= floater Earhorns= fluffy Eyebrows= ant Nose= basic Neck= floofy Cheek= axolotl Tail= soft Tertiary= dragon
+
+PrimaryColor= ivory SecondaryColor= blush EyeColor= blush PrimaryMarks= drip SecondaryMarks= mittens Eyes= darkwide Shell= clouds Legs= wyvern Earhorns= pointy Eyebrows= mothy Nose= whiskers Neck= plated Cheek= pins Tail= stinger Tertiary= shedding
+
+PrimaryColor= fern SecondaryColor= white EyeColor= gold PrimaryMarks= alternating SecondaryMarks= points Eyes= four Shell= isopod Legs= six Earhorns= innocent Eyebrows= ant Nose= horn Neck= smooth Cheek= axolotl Tail= tempura Tertiary= vines
