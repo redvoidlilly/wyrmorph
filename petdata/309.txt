@@ -1,0 +1,5 @@
+PrimaryColor= apricot SecondaryColor= coral EyeColor= black PrimaryMarks= powder SecondaryMarks= points Eyes= darkwide Shell= spectre Legs= six Earhorns= drake Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= superfluff Tertiary= bow
+
+PrimaryColor= blue SecondaryColor= grey EyeColor= blue PrimaryMarks= tips SecondaryMarks= socks Eyes= sleepy Shell= clouds Legs= six Earhorns= fluffy Eyebrows= ant Nose= chomps Neck= plated Cheek= tuft Tail= whirl Tertiary= nocturne
+
+PrimaryColor= ivory SecondaryColor= charcoal EyeColor= black PrimaryMarks= powder SecondaryMarks= underbelly Eyes= googly Shell= clouds Legs= floater Earhorns= pointy Eyebrows= skull Nose= whiskers Neck= tufty Cheek= axolotl Tail= tempura Tertiary= vines

@@ -1,0 +1,1 @@
+PrimaryColor= cream SecondaryColor= orange EyeColor= darkgrey PrimaryMarks= none SecondaryMarks= mittens Eyes= sleepy Shell= pinecone Legs= six Earhorns= innocent Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= whirl Tertiary= nocturne

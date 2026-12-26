@@ -1,0 +1,1 @@
+PrimaryColor= ivory SecondaryColor= grey EyeColor= maroon PrimaryMarks= none SecondaryMarks= cuffs Eyes= wide Shell= spectre Legs= six Earhorns= pointy Eyebrows= circle Nose= chomps Neck= tufty Cheek= tuft Tail= fishy Tertiary= dragon

@@ -1,0 +1,1 @@
+PrimaryColor= jade SecondaryColor= lightgrey EyeColor= jade PrimaryMarks= stripes SecondaryMarks= underbelly Eyes= grump Shell= spectre Legs= floater Earhorns= foxleaf Eyebrows= circle Nose= basic Neck= tufty Cheek= tuft Tail= tassel Tertiary= scarf
