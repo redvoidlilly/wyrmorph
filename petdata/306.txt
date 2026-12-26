@@ -1,0 +1,5 @@
+PrimaryColor= lavender SecondaryColor= amaranth EyeColor= green PrimaryMarks= alternating SecondaryMarks= socks Eyes= sleepy Shell= mossy Legs= swimmereets Earhorns= innocent Eyebrows= buge Nose= horn Neck= leostar Cheek= squishy Tail= superfluff Tertiary= bow
+
+PrimaryColor= black SecondaryColor= red EyeColor= skyblue PrimaryMarks= core SecondaryMarks= cuffs Eyes= four Shell= spectre Legs= floater Earhorns= drooped Eyebrows= alien Nose= basic Neck= plated Cheek= squishy Tail= stinger Tertiary= crownhalo
+
+PrimaryColor= blue SecondaryColor= pewter EyeColor= cream PrimaryMarks= lowstripe SecondaryMarks= points Eyes= sleepy Shell= isopod Legs= wyvern Earhorns= drooped Eyebrows= mothy Nose= gar Neck= mothruff Cheek= tuft Tail= devil Tertiary= scarf
